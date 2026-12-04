@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:40-05:00",
+ "updated": "2026-12-04T17:02-05:00",
  "today": "2026-12-04",
  "paper_trading": {
   "status": "live",
@@ -3860,7 +3860,7 @@
  "earnings": {
   "rule": "EPS surprise >= 50% (S&P 1500 + Russell 2000), buy the reaction-session open, sell the close 20 sessions later; vs every tracked reporter the same week; cost 0.10% / 0.40%.",
   "pass_bar": "mean excess after cost >= +0.5% with 95% CI lower bound > -0.5% (judged on completed events)",
-  "next_decision": "First read mid-to-late Nov 2026; fuller read early Dec",
+  "next_decision": "Final read on every event reacting 2026-10-12 .. 2027-03-31, once all have 20 days (~late Apr 2027); same bar. The Dec 4 read (46 done, -2.92) is interim only (user decision 2026-12-04)",
   "live_path": {
    "beats": [
     {
@@ -4325,7 +4325,7 @@
     2.63
    ],
    "mean_interim_all": -0.18,
-   "verdict_so_far": "FAIL",
+   "verdict_so_far": "interim fail (46 done; final read ~late Apr 2027)",
    "median_atm_spread_pct": 30.7,
    "n_spreads": 88,
    "yf_checked": 196,
