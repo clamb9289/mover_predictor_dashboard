@@ -705,18 +705,42 @@ function bindLineCharts() {
   });
 }
 
+function paperView(v) {
+  document.getElementById('pv-acct').style.display = v === 'acct' ? '' : 'none';
+  document.getElementById('pv-picks').style.display = v === 'picks' ? '' : 'none';
+  document.querySelectorAll('[data-pv]').forEach(b => b.classList.toggle('active', b.dataset.pv === v));
+}
+
 function paperChart(h) {
   if (!h || !(h.dates || []).length) return '';
   const md = (d, long) => { if (long) return d; const p = d.split('-'); return `${+p[1]}/${+p[2]}`; };
-  const rows = h.dates.map((d, i) => ({d, e: (h.earnings || [])[i], m: (h.momentum || [])[i], a: (h.apple || [])[i], s: (h.spy || [])[i]})).reverse();
-  return `<div class="card-title" style="margin-top:4px">Since paper trading started: % change by account vs SPY</div>` +
+  const rows = h.dates.map((d, i) => ({d, e: (h.earnings || [])[i], m: (h.momentum || [])[i], a: (h.apple || [])[i], s: (h.spy || [])[i],
+                                       ep: (h.earnings_picks || [])[i], mp: (h.momentum_picks || [])[i]})).reverse();
+  // 2026-12-18: "Picks only" view (user request) -- the stocks each strategy bought, as if fully invested; the account
+  // view includes the idle money parked in SPY, which makes the earnings account track SPY closely
+  const hasPicks = (h.earnings_picks || []).some(v => v != null);
+  const toggle = hasPicks ? `<div class="chart-toggle-group" style="display:inline-flex;margin:2px 0 8px">` +
+    `<div class="chart-toggle-btn active" data-pv="acct" onclick="paperView('acct')">Account balance</div>` +
+    `<div class="chart-toggle-btn" data-pv="picks" onclick="paperView('picks')">Picks only</div></div>` : '';
+  const picks = hasPicks ? `<div id="pv-picks" style="display:none">` +
+    lineChart({id: 'lc-paper-picks', xs: h.dates, xFmt: md, aria: 'Strategy picks only (no SPY sleeve) vs SPY',
+      series: [{name: 'Earnings picks only', short: 'Earnings picks', color: 'var(--series-1)', ys: h.earnings_picks || []},
+               {name: 'Momentum picks only', short: 'Momentum picks', color: 'var(--series-2)', ys: h.momentum_picks || []},
+               {name: 'SPY', short: 'SPY', color: 'var(--muted)', dash: true, ys: h.spy || []}]}) +
+    `<div class="rule">Only the stocks each strategy bought, as if all the money were in them: day by day, the picks' gain ` +
+    `divided by what was invested in them (buys and sales at their actual fills). No SPY sleeve, no cash. The earnings account ` +
+    `holds only a slice in picks, so its balance moves far less than this line.</div></div>` : '';
+  return `<div class="card-title" style="margin-top:4px">Since paper trading started: % change by account vs SPY</div>` + toggle +
+    `<div id="pv-acct">` +
     lineChart({id: 'lc-paper', xs: h.dates, xFmt: md, aria: 'Paper account returns since start vs SPY',
       series: [{name: 'Earnings beats', short: 'Earnings', color: 'var(--series-1)', ys: h.earnings || []},
                {name: 'Momentum (top 1%)', short: 'Momentum', color: 'var(--series-2)', ys: h.momentum || []},
                {name: 'SPY (same start money)', short: 'SPY', color: 'var(--muted)', dash: true, ys: h.spy || []}]}) +
-    `<div class="rule">Last reading of each day. The Apple account hasn't traded yet, so it sits on the SPY line.</div>` +
+    `<div class="rule">Last reading of each day, whole account (picks plus idle money in SPY). The Apple account hasn't traded yet, so it sits on the SPY line.</div></div>` +
+    picks +
     `<details class="lc-table"><summary>Show as a table</summary>` +
-    table([['Date', r => esc(r.d)], ['Earnings', r => pct(r.e)], ['Momentum', r => pct(r.m)], ['Apple', r => pct(r.a)], ['SPY', r => pct(r.s)]], rows) +
+    table([['Date', r => esc(r.d)], ['Earnings', r => pct(r.e)], ['Earnings picks', r => pct(r.ep)], ['Momentum', r => pct(r.m)],
+           ['Momentum picks', r => pct(r.mp)], ['Apple', r => pct(r.a)], ['SPY', r => pct(r.s)]], rows) +
     `</details>`;
 }
 
