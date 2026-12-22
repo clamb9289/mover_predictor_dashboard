@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:33-05:00",
+ "updated": "2026-12-22T15:40-05:00",
  "today": "2026-12-22",
  "paper_trading": {
   "status": "live",
@@ -102,7 +102,7 @@
     -6.604,
     -5.373,
     -4.831,
-    -5.401
+    -5.28
    ],
    "earnings": [
     0.0,
@@ -152,7 +152,7 @@
     -4.97,
     -3.818,
     -3.053,
-    -3.78
+    -3.723
    ],
    "momentum": [
     0.0,
@@ -202,7 +202,7 @@
     -10.306,
     -11.309,
     -11.941,
-    -16.728
+    -15.691
    ],
    "apple": [
     0.0,
@@ -252,7 +252,7 @@
     -6.864,
     -5.657,
     -5.207,
-    -5.807
+    -5.593
    ],
    "earnings_picks": [
     null,
@@ -302,7 +302,7 @@
     1.419,
     2.517,
     4.635,
-    2.649
+    2.622
    ],
    "momentum_picks": [
     null,
@@ -352,7 +352,7 @@
     -13.522,
     -14.277,
     -14.753,
-    -18.351
+    -17.578
    ]
   },
   "miss_short": {
@@ -360,7 +360,7 @@
    "status": "live",
    "started": "2026-12-14",
    "opened": 1,
-   "open_now": 1,
+   "open_now": 0,
    "closed": 0,
    "mean_pl_pct": null,
    "won_pct": null,
@@ -368,10 +368,12 @@
    "skipped": 0,
    "skip_reasons": {},
    "window_opened": 0,
-   "last_run": "2026-12-22T09:55:00-05:00",
+   "last_run": "2026-12-22T15:40:44-05:00",
    "error": null,
    "missing": [],
-   "unexpected": [],
+   "unexpected": [
+    "ESOA"
+   ],
    "shorts": [
     {
      "ticker": "ESOA",
@@ -382,9 +384,9 @@
      "universe": "r2000",
      "entry_fill": 6.85,
      "cover_fill": null,
-     "price": 8.6297,
-     "pl_pct": -25.98,
-     "closed": null,
+     "price": null,
+     "pl_pct": null,
+     "closed": "2026-12-22",
      "ssr_at_open": true,
      "in_window": false
     }
@@ -397,13 +399,13 @@
     "status": "live",
     "started": "2026-10-16",
     "start_equity": 3000.0,
-    "equity": 2886.6,
-    "return_pct": -3.78,
+    "equity": 2888.32,
+    "return_pct": -3.72,
     "cash": 5.81,
-    "spy_value": 1610.38,
+    "spy_value": 1612.49,
     "open_positions": 6,
-    "last_run": "2026-12-22T09:55:00-05:00",
-    "last_phase": "morning",
+    "last_run": "2026-12-22T15:40:44-05:00",
+    "last_phase": "close",
     "error": null,
     "missing": [],
     "unexpected": [
@@ -573,277 +575,277 @@
     "holdings": {
      "ACAD": {
       "qty": 0.0,
-      "price": 18.33,
+      "price": 18.06,
       "value": 0.0
      },
      "ACCO": {
       "qty": 0.0,
-      "price": 4.8299,
+      "price": 4.795,
       "value": 0.0
      },
      "ACRE": {
       "qty": 3.824934,
-      "price": 3.81,
-      "value": 14.57
+      "price": 3.815,
+      "value": 14.59
      },
      "ADCT": {
       "qty": 0.0,
-      "price": 1.4,
+      "price": 1.445,
       "value": 0.0
      },
      "AEHR": {
       "qty": 0.262205,
-      "price": 51.83,
-      "value": 13.59
+      "price": 51.48,
+      "value": 13.5
      },
      "AGL": {
       "qty": 0.0,
-      "price": 97.26,
+      "price": 94.16,
       "value": 0.0
      },
      "AIP": {
       "qty": 0.0,
-      "price": 19.66,
+      "price": 19.399,
       "value": 0.0
      },
      "ALEC": {
       "qty": 6.615741,
-      "price": 3.3714,
-      "value": 22.3
+      "price": 3.325,
+      "value": 22.0
      },
      "ALGT": {
       "qty": 0.176706,
-      "price": 84.92,
-      "value": 15.01
+      "price": 84.08,
+      "value": 14.86
      },
      "ALKS": {
       "qty": 0.319905,
-      "price": 65.26,
-      "value": 20.88
+      "price": 65.52,
+      "value": 20.96
      },
      "AMH": {
       "qty": 0.0,
-      "price": 33.16,
+      "price": 33.315,
       "value": 0.0
      },
      "AMN": {
       "qty": 0.337999,
-      "price": 31.87,
-      "value": 10.77
+      "price": 31.93,
+      "value": 10.79
      },
      "AMR": {
       "qty": 0.091035,
-      "price": 142.68,
-      "value": 12.99
+      "price": 150.79,
+      "value": 13.73
      },
      "AMTX": {
       "qty": 0.0,
-      "price": 0.8139,
+      "price": 0.8877,
       "value": 0.0
      },
      "AOSL": {
       "qty": 0.661644,
-      "price": 23.4,
-      "value": 15.48
+      "price": 23.97,
+      "value": 15.86
      },
      "APPN": {
       "qty": 0.275142,
-      "price": 55.45,
-      "value": 15.26
+      "price": 57.09,
+      "value": 15.71
      },
      "ARDT": {
       "qty": 1.025256,
-      "price": 17.76,
-      "value": 18.21
+      "price": 17.875,
+      "value": 18.33
      },
      "ARHS": {
       "qty": 1.174355,
-      "price": 10.78,
-      "value": 12.66
+      "price": 10.64,
+      "value": 12.5
      },
      "ASPN": {
       "qty": 2.956693,
-      "price": 4.665,
-      "value": 13.79
+      "price": 4.545,
+      "value": 13.44
      },
      "ATNI": {
       "qty": 0.0,
-      "price": 29.62,
+      "price": 30.325,
       "value": 0.0
      },
      "AVAV": {
       "qty": 0.11637,
-      "price": 140.67,
-      "value": 16.37
+      "price": 140.25,
+      "value": 16.32
      },
      "BBWI": {
       "qty": 0.786921,
-      "price": 13.905,
-      "value": 10.94
+      "price": 13.72,
+      "value": 10.8
      },
      "BCRX": {
       "qty": 1.756757,
-      "price": 7.085,
-      "value": 12.45
+      "price": 7.115,
+      "value": 12.5
      },
      "BFLY": {
       "qty": 2.050409,
-      "price": 6.07,
-      "value": 12.45
+      "price": 5.725,
+      "value": 11.74
      },
      "BJRI": {
       "qty": 0.0,
-      "price": 65.355,
+      "price": 65.78,
       "value": 0.0
      },
      "BKSY": {
       "qty": 0.811892,
-      "price": 19.15,
-      "value": 15.55
+      "price": 19.18,
+      "value": 15.57
      },
      "BLZE": {
       "qty": 0.0,
-      "price": 10.2,
+      "price": 10.33,
       "value": 0.0
      },
      "BMRN": {
       "qty": 0.0,
-      "price": 64.685,
+      "price": 63.51,
       "value": 0.0
      },
      "BTBT": {
       "qty": 0.0,
-      "price": 0.5112,
+      "price": 0.5176,
       "value": 0.0
      },
      "BULL": {
       "qty": 0.0,
-      "price": 3.875,
+      "price": 3.935,
       "value": 0.0
      },
      "CALY": {
       "qty": 0.853357,
-      "price": 16.79,
-      "value": 14.33
+      "price": 16.935,
+      "value": 14.45
      },
      "CARS": {
       "qty": 1.120896,
-      "price": 16.965,
-      "value": 19.02
+      "price": 16.985,
+      "value": 19.04
      },
      "CDNA": {
       "qty": 0.0,
-      "price": 91.44,
+      "price": 86.46,
       "value": 0.0
      },
      "CHPT": {
       "qty": 1.292832,
-      "price": 13.19,
-      "value": 17.05
+      "price": 12.37,
+      "value": 15.99
      },
      "CLMT": {
       "qty": 0.0,
-      "price": 28.56,
+      "price": 28.455,
       "value": 0.0
      },
      "CLNE": {
       "qty": 8.15847,
-      "price": 1.31,
-      "value": 10.69
+      "price": 1.245,
+      "value": 10.16
      },
      "CMCO": {
       "qty": 0.0,
-      "price": 18.83,
+      "price": 19.175,
       "value": 0.0
      },
      "CNC": {
       "qty": 0.227342,
-      "price": 64.645,
-      "value": 14.7
+      "price": 64.01,
+      "value": 14.55
      },
      "CNH": {
       "qty": 1.206245,
-      "price": 11.865,
-      "value": 14.31
+      "price": 11.88,
+      "value": 14.33
      },
      "CNO": {
       "qty": 0.0,
-      "price": 50.92,
+      "price": 50.825,
       "value": 0.0
      },
      "CODI": {
       "qty": 1.157165,
-      "price": 13.84,
-      "value": 16.02
+      "price": 13.66,
+      "value": 15.81
      },
      "COIN": {
       "qty": 0.101065,
-      "price": 94.77,
-      "value": 9.58
+      "price": 95.2099,
+      "value": 9.62
      },
      "CPT": {
       "qty": 0.147752,
-      "price": 98.44,
-      "value": 14.54
+      "price": 98.67,
+      "value": 14.58
      },
      "CSTL": {
       "qty": 0.419271,
-      "price": 35.31,
-      "value": 14.8
+      "price": 35.47,
+      "value": 14.87
      },
      "CTRI": {
       "qty": 0.0,
-      "price": 25.14,
+      "price": 25.285,
       "value": 0.0
      },
      "CVEO": {
       "qty": 0.0,
-      "price": 34.54,
+      "price": 34.025,
       "value": 0.0
      },
      "DCTH": {
       "qty": 0.7884,
-      "price": 20.65,
-      "value": 16.28
+      "price": 20.52,
+      "value": 16.18
      },
      "DEA": {
       "qty": 0.652498,
-      "price": 20.75,
-      "value": 13.54
+      "price": 20.83,
+      "value": 13.59
      },
      "DINO": {
       "qty": 0.0,
-      "price": 87.2,
+      "price": 87.96,
       "value": 0.0
      },
      "DOC": {
       "qty": 0.757825,
-      "price": 20.485,
+      "price": 20.475,
       "value": 15.52
      },
      "DTIL": {
       "qty": 0.0,
-      "price": 8.58,
+      "price": 8.69,
       "value": 0.0
      },
      "ECPG": {
       "qty": 0.136645,
-      "price": 96.92,
-      "value": 13.24
+      "price": 99.46,
+      "value": 13.59
      },
      "EGBN": {
       "qty": 0.0,
-      "price": 28.83,
+      "price": 28.57,
       "value": 0.0
      },
      "ELF": {
       "qty": 0.0,
-      "price": 96.8,
+      "price": 95.79,
       "value": 0.0
      },
      "ETON": {
       "qty": 0.0,
-      "price": 69.98,
+      "price": 68.645,
       "value": 0.0
      },
      "EVGO": {
@@ -853,568 +855,568 @@
      },
      "EWTX": {
       "qty": 0.0,
-      "price": 43.63,
+      "price": 43.24,
       "value": 0.0
      },
      "EYE": {
       "qty": 0.815676,
-      "price": 18.57,
-      "value": 15.15
+      "price": 18.89,
+      "value": 15.41
      },
      "FBIN": {
       "qty": 0.307045,
-      "price": 45.019,
-      "value": 13.82
+      "price": 44.97,
+      "value": 13.81
      },
      "FLGT": {
       "qty": 0.0,
-      "price": 25.17,
+      "price": 25.0,
       "value": 0.0
      },
      "FOXA": {
       "qty": 0.093726,
-      "price": 73.12,
-      "value": 6.85
+      "price": 73.21,
+      "value": 6.86
      },
      "FOXF": {
       "qty": 0.844406,
-      "price": 16.14,
-      "value": 13.63
+      "price": 16.335,
+      "value": 13.79
      },
      "FTK": {
       "qty": 0.0,
-      "price": 24.415,
+      "price": 23.71,
       "value": 0.0
      },
      "FUN": {
       "qty": 0.0,
-      "price": 9.17,
+      "price": 8.785,
       "value": 0.0
      },
      "GCT": {
       "qty": 0.231362,
-      "price": 68.71,
-      "value": 15.9
+      "price": 69.015,
+      "value": 15.97
      },
      "GKOS": {
       "qty": 0.0,
-      "price": 274.02,
+      "price": 274.25,
       "value": 0.0
      },
      "GLUE": {
       "qty": 0.0,
-      "price": 9.33,
+      "price": 9.335,
       "value": 0.0
      },
      "GNL": {
       "qty": 2.115493,
-      "price": 6.14,
-      "value": 12.99
+      "price": 6.04,
+      "value": 12.78
      },
      "GPRE": {
       "qty": 0.0,
-      "price": 12.65,
+      "price": 12.69,
       "value": 0.0
      },
      "GRAL": {
       "qty": 0.125219,
-      "price": 89.83,
-      "value": 11.25
+      "price": 86.67,
+      "value": 10.85
      },
      "H": {
       "qty": 0.085951,
-      "price": 181.11,
-      "value": 15.57
+      "price": 180.88,
+      "value": 15.55
      },
      "HCI": {
       "qty": 0.071935,
-      "price": 180.28,
-      "value": 12.97
+      "price": 182.71,
+      "value": 13.14
      },
      "HE": {
       "qty": 1.606127,
-      "price": 7.645,
-      "value": 12.28
+      "price": 7.765,
+      "value": 12.47
      },
      "HG": {
       "qty": 0.421738,
-      "price": 35.91,
-      "value": 15.14
+      "price": 36.07,
+      "value": 15.21
      },
      "HGV": {
       "qty": 0.418056,
-      "price": 38.225,
-      "value": 15.98
+      "price": 38.56,
+      "value": 16.12
      },
      "HL": {
       "qty": 0.0,
-      "price": 11.405,
+      "price": 11.46,
       "value": 0.0
      },
      "HMN": {
       "qty": 0.0,
-      "price": 45.395,
+      "price": 45.84,
       "value": 0.0
      },
      "HP": {
       "qty": 0.0,
-      "price": 35.905,
+      "price": 35.795,
       "value": 0.0
      },
      "HRTG": {
       "qty": 0.0,
-      "price": 30.09,
+      "price": 30.84,
       "value": 0.0
      },
      "HTFL": {
       "qty": 0.258889,
-      "price": 42.385,
-      "value": 10.97
+      "price": 42.53,
+      "value": 11.01
      },
      "HUT": {
       "qty": 0.0,
-      "price": 58.0258,
+      "price": 56.84,
       "value": 0.0
      },
      "IDCC": {
       "qty": 0.044342,
-      "price": 273.025,
-      "value": 12.11
+      "price": 269.7075,
+      "value": 11.96
      },
      "IMAX": {
       "qty": 0.0,
-      "price": 49.61,
+      "price": 49.33,
       "value": 0.0
      },
      "INNV": {
       "qty": 1.557292,
-      "price": 9.945,
-      "value": 15.49
+      "price": 9.75,
+      "value": 15.18
      },
      "INSP": {
       "qty": 0.238149,
-      "price": 54.39,
-      "value": 12.95
+      "price": 53.98,
+      "value": 12.86
      },
      "INSW": {
       "qty": 0.0,
-      "price": 105.82,
+      "price": 107.26,
       "value": 0.0
      },
      "INTT": {
       "qty": 0.0,
-      "price": 11.615,
+      "price": 11.29,
       "value": 0.0
      },
      "IPI": {
       "qty": 0.0,
-      "price": 32.21,
+      "price": 31.51,
       "value": 0.0
      },
      "IVT": {
       "qty": 0.489127,
-      "price": 30.1,
-      "value": 14.72
+      "price": 30.4,
+      "value": 14.87
      },
      "KROS": {
       "qty": 1.48768,
-      "price": 11.755,
-      "value": 17.49
+      "price": 11.93,
+      "value": 17.75
      },
      "KTB": {
       "qty": 0.195192,
-      "price": 71.21,
-      "value": 13.9
+      "price": 70.675,
+      "value": 13.8
      },
      "LASR": {
       "qty": 0.0,
-      "price": 44.25,
+      "price": 44.045,
       "value": 0.0
      },
      "LAUR": {
       "qty": 0.0,
-      "price": 33.875,
+      "price": 34.26,
       "value": 0.0
      },
      "LCUT": {
       "qty": 1.683857,
-      "price": 6.57,
-      "value": 11.06
+      "price": 6.295,
+      "value": 10.6
      },
      "LEGH": {
       "qty": 0.40225,
-      "price": 26.51,
-      "value": 10.66
+      "price": 26.71,
+      "value": 10.74
      },
      "LGN": {
       "qty": 0.0,
-      "price": 40.25,
+      "price": 40.05,
       "value": 0.0
      },
      "LION": {
       "qty": 0.0,
-      "price": 13.105,
+      "price": 13.17,
       "value": 0.0
      },
      "LPX": {
       "qty": 0.189359,
-      "price": 67.28,
-      "value": 12.74
+      "price": 67.91,
+      "value": 12.86
      },
      "LULU": {
       "qty": 0.0,
-      "price": 89.845,
+      "price": 91.37,
       "value": 0.0
      },
      "LUNR": {
       "qty": 1.050836,
-      "price": 10.42,
-      "value": 10.95
+      "price": 10.14,
+      "value": 10.66
      },
      "LXRX": {
       "qty": 9.881579,
-      "price": 1.795,
-      "value": 17.74
+      "price": 1.815,
+      "value": 17.94
      },
      "M": {
       "qty": 0.632144,
-      "price": 17.8,
-      "value": 11.25
+      "price": 17.905,
+      "value": 11.32
      },
      "MAC": {
       "qty": 0.588789,
-      "price": 22.91,
-      "value": 13.49
+      "price": 22.88,
+      "value": 13.47
      },
      "MBC": {
       "qty": 0.0,
-      "price": 5.32,
+      "price": 5.305,
       "value": 0.0
      },
      "MQ": {
       "qty": 0.0,
-      "price": 16.48,
+      "price": 16.285,
       "value": 0.0
      },
      "MRNA": {
       "qty": 0.059143,
-      "price": 246.64,
-      "value": 14.59
+      "price": 249.055,
+      "value": 14.73
      },
      "NRG": {
       "qty": 0.0,
-      "price": 106.6,
+      "price": 106.81,
       "value": 0.0
      },
      "NTGR": {
       "qty": 0.0,
-      "price": 23.045,
+      "price": 22.93,
       "value": 0.0
      },
      "NVCR": {
       "qty": 1.164861,
-      "price": 13.165,
-      "value": 15.34
+      "price": 13.115,
+      "value": 15.28
      },
      "NVRI": {
       "qty": 0.0,
-      "price": 23.85,
+      "price": 23.93,
       "value": 0.0
      },
      "OFIX": {
       "qty": 0.0,
-      "price": 6.1699,
+      "price": 6.19,
       "value": 0.0
      },
      "OLED": {
       "qty": 0.161863,
-      "price": 73.72,
-      "value": 11.93
+      "price": 74.465,
+      "value": 12.05
      },
      "OPTU": {
       "qty": 0.0,
-      "price": 0.5204,
+      "price": 0.5363,
       "value": 0.0
      },
      "ORA": {
       "qty": 0.161332,
-      "price": 89.445,
-      "value": 14.43
+      "price": 88.265,
+      "value": 14.24
      },
      "OSCR": {
       "qty": 0.0,
-      "price": 26.525,
+      "price": 26.44,
       "value": 0.0
      },
      "PANL": {
       "qty": 0.0,
-      "price": 9.36,
+      "price": 9.35,
       "value": 0.0
      },
      "PARR": {
       "qty": 0.0,
-      "price": 64.06,
+      "price": 64.64,
       "value": 0.0
      },
      "PEB": {
       "qty": 0.0,
-      "price": 19.98,
+      "price": 20.105,
       "value": 0.0
      },
      "PENN": {
       "qty": 0.881973,
-      "price": 18.345,
-      "value": 16.18
+      "price": 17.545,
+      "value": 15.47
      },
      "PII": {
       "qty": 0.0,
-      "price": 58.47,
+      "price": 59.26,
       "value": 0.0
      },
      "PRIM": {
       "qty": 0.177028,
-      "price": 73.32,
-      "value": 12.98
+      "price": 72.93,
+      "value": 12.91
      },
      "PRVA": {
       "qty": 0.0,
-      "price": 27.255,
+      "price": 26.77,
       "value": 0.0
      },
      "PTEN": {
       "qty": 0.0,
-      "price": 10.62,
+      "price": 10.595,
       "value": 0.0
      },
      "QDEL": {
       "qty": 1.021175,
-      "price": 7.95,
-      "value": 8.12
+      "price": 8.485,
+      "value": 8.66
      },
      "REAL": {
       "qty": 0.0,
-      "price": 13.35,
+      "price": 13.62,
       "value": 0.0
      },
      "RELY": {
       "qty": 0.0,
-      "price": 27.18,
+      "price": 26.32,
       "value": 0.0
      },
      "RGNX": {
       "qty": 2.02973,
-      "price": 6.93,
-      "value": 14.07
+      "price": 6.71,
+      "value": 13.62
      },
      "RHP": {
       "qty": 0.111573,
-      "price": 128.15,
-      "value": 14.3
+      "price": 129.095,
+      "value": 14.4
      },
      "RIOT": {
       "qty": 0.0,
-      "price": 16.795,
+      "price": 17.105,
       "value": 0.0
      },
      "RLJ": {
       "qty": 0.0,
-      "price": 11.795,
+      "price": 11.84,
       "value": 0.0
      },
      "RNA": {
       "qty": 0.0,
-      "price": 6.92,
+      "price": 6.65,
       "value": 0.0
      },
      "ROIV": {
       "qty": 0.371082,
-      "price": 41.985,
-      "value": 15.58
+      "price": 42.11,
+      "value": 15.63
      },
      "RUN": {
       "qty": 0.0,
-      "price": 7.99,
+      "price": 7.885,
       "value": 0.0
      },
      "SABR": {
       "qty": 0.0,
-      "price": 1.685,
+      "price": 1.775,
       "value": 0.0
      },
      "SBGI": {
       "qty": 0.0,
-      "price": 18.47,
+      "price": 18.15,
       "value": 0.0
      },
      "SEDG": {
       "qty": 0.454684,
-      "price": 20.64,
-      "value": 9.38
+      "price": 20.53,
+      "value": 9.33
      },
      "SEI": {
       "qty": 0.0,
-      "price": 69.58,
+      "price": 68.755,
       "value": 0.0
      },
      "SFIX": {
       "qty": 5.014286,
-      "price": 3.545,
-      "value": 17.78
+      "price": 3.785,
+      "value": 18.98
      },
      "SHAZ": {
       "qty": 0.745259,
-      "price": 29.35,
-      "value": 21.87
+      "price": 29.01,
+      "value": 21.62
      },
      "SLG": {
       "qty": 0.324935,
-      "price": 51.345,
-      "value": 16.68
+      "price": 51.095,
+      "value": 16.6
      },
      "SPY": {
       "qty": 2.215656,
-      "price": 726.82,
-      "value": 1610.38
+      "price": 727.77,
+      "value": 1612.49
      },
      "SUPN": {
       "qty": 0.354172,
-      "price": 33.21,
-      "value": 11.76
+      "price": 33.445,
+      "value": 11.85
      },
      "SXC": {
       "qty": 1.386322,
-      "price": 10.35,
-      "value": 14.35
+      "price": 10.625,
+      "value": 14.73
      },
      "TALO": {
       "qty": 0.947402,
-      "price": 14.0633,
-      "value": 13.32
+      "price": 13.8,
+      "value": 13.07
      },
      "TARS": {
       "qty": 0.202,
-      "price": 76.5,
-      "value": 15.45
+      "price": 79.41,
+      "value": 16.04
      },
      "TBI": {
       "qty": 0.0,
-      "price": 12.45,
+      "price": 12.76,
       "value": 0.0
      },
      "TDS": {
       "qty": 0.45409,
-      "price": 34.565,
-      "value": 15.7
+      "price": 35.01,
+      "value": 15.9
      },
      "TITN": {
       "qty": 0.619426,
-      "price": 19.855,
-      "value": 12.3
+      "price": 19.66,
+      "value": 12.18
      },
      "TMDX": {
       "qty": 0.0,
-      "price": 97.385,
+      "price": 96.57,
       "value": 0.0
      },
      "TNDM": {
       "qty": 0.930636,
-      "price": 17.06,
-      "value": 15.88
+      "price": 16.525,
+      "value": 15.38
      },
      "TNET": {
       "qty": 0.0,
-      "price": 61.686,
+      "price": 60.57,
       "value": 0.0
      },
      "TTI": {
       "qty": 2.44942,
-      "price": 5.615,
-      "value": 13.75
+      "price": 5.635,
+      "value": 13.8
      },
      "TXG": {
       "qty": 0.0,
-      "price": 70.29,
+      "price": 68.68,
       "value": 0.0
      },
      "UDR": {
       "qty": 0.0,
-      "price": 37.39,
+      "price": 37.435,
       "value": 0.0
      },
      "UGI": {
       "qty": 0.0,
-      "price": 31.77,
+      "price": 31.965,
       "value": 0.0
      },
      "ULH": {
       "qty": 0.772822,
-      "price": 23.04,
-      "value": 17.81
+      "price": 22.56,
+      "value": 17.43
      },
      "VCEL": {
       "qty": 0.0,
-      "price": 61.56,
+      "price": 61.86,
       "value": 0.0
      },
      "VIA": {
       "qty": 0.419429,
-      "price": 42.35,
-      "value": 17.76
+      "price": 42.45,
+      "value": 17.8
      },
      "VRNS": {
       "qty": 0.306039,
-      "price": 49.7439,
-      "value": 15.22
+      "price": 49.59,
+      "value": 15.18
      },
      "VSNT": {
       "qty": 0.0,
-      "price": 40.02,
+      "price": 41.145,
       "value": 0.0
      },
      "WLTH": {
       "qty": 1.420749,
-      "price": 9.8,
-      "value": 13.92
+      "price": 9.89,
+      "value": 14.05
      },
      "WRLD": {
       "qty": 0.0,
-      "price": 125.555,
+      "price": 121.42,
       "value": 0.0
      },
      "WTI": {
       "qty": 3.616505,
-      "price": 2.825,
-      "value": 10.22
+      "price": 2.735,
+      "value": 9.89
      },
      "WWW": {
       "qty": 0.0,
-      "price": 23.13,
+      "price": 22.84,
       "value": 0.0
      },
      "WY": {
       "qty": 0.745746,
-      "price": 18.815,
-      "value": 14.03
+      "price": 18.88,
+      "value": 14.08
      },
      "XHR": {
       "qty": 0.678457,
-      "price": 20.16,
-      "value": 13.68
+      "price": 20.19,
+      "value": 13.7
      },
      "XNCR": {
       "qty": 0.422266,
-      "price": 37.49,
-      "value": 15.83
+      "price": 36.275,
+      "value": 15.32
      },
      "XRX": {
       "qty": 8.264045,
-      "price": 1.145,
-      "value": 9.46
+      "price": 1.305,
+      "value": 10.78
      },
      "ZUMZ": {
       "qty": 1.16,
-      "price": 11.01,
-      "value": 12.77
+      "price": 11.11,
+      "value": 12.89
      }
     },
     "positions": [
@@ -1424,9 +1426,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 21.98,
-      "price": 18.33,
+      "price": 18.06,
       "value": 0.0,
-      "pl_pct": -16.61
+      "pl_pct": -17.83
      },
      {
       "symbol": "ACCO",
@@ -1434,9 +1436,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 5.29,
-      "price": 4.8299,
+      "price": 4.795,
       "value": 0.0,
-      "pl_pct": -8.7
+      "pl_pct": -9.36
      },
      {
       "symbol": "ACRE",
@@ -1444,9 +1446,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 3.7883,
-      "price": 3.81,
-      "value": 14.57,
-      "pl_pct": 0.57
+      "price": 3.815,
+      "value": 14.59,
+      "pl_pct": 0.7
      },
      {
       "symbol": "ADCT",
@@ -1454,9 +1456,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 1.6125,
-      "price": 1.4,
+      "price": 1.445,
       "value": 0.0,
-      "pl_pct": -13.18
+      "pl_pct": -10.39
      },
      {
       "symbol": "AEHR",
@@ -1464,9 +1466,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 56.33,
-      "price": 51.83,
-      "value": 13.59,
-      "pl_pct": -7.99
+      "price": 51.48,
+      "value": 13.5,
+      "pl_pct": -8.61
      },
      {
       "symbol": "AGL",
@@ -1474,9 +1476,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 111.95,
-      "price": 97.26,
+      "price": 94.16,
       "value": 0.0,
-      "pl_pct": -13.12
+      "pl_pct": -15.89
      },
      {
       "symbol": "AIP",
@@ -1484,9 +1486,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 17.06,
-      "price": 19.66,
+      "price": 19.399,
       "value": 0.0,
-      "pl_pct": 15.24
+      "pl_pct": 13.71
      },
      {
       "symbol": "ALEC",
@@ -1494,9 +1496,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 2.1902,
-      "price": 3.3714,
-      "value": 22.3,
-      "pl_pct": 53.93
+      "price": 3.325,
+      "value": 22.0,
+      "pl_pct": 51.81
      },
      {
       "symbol": "ALGT",
@@ -1504,9 +1506,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 85.0,
-      "price": 84.92,
-      "value": 15.01,
-      "pl_pct": -0.09
+      "price": 84.08,
+      "value": 14.86,
+      "pl_pct": -1.08
      },
      {
       "symbol": "ALKS",
@@ -1514,9 +1516,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 46.17,
-      "price": 65.26,
-      "value": 20.88,
-      "pl_pct": 41.35
+      "price": 65.52,
+      "value": 20.96,
+      "pl_pct": 41.91
      },
      {
       "symbol": "AMH",
@@ -1524,9 +1526,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 33.18,
-      "price": 33.16,
+      "price": 33.315,
       "value": 0.0,
-      "pl_pct": -0.06
+      "pl_pct": 0.41
      },
      {
       "symbol": "AMN",
@@ -1534,9 +1536,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 42.87,
-      "price": 31.87,
-      "value": 10.77,
-      "pl_pct": -25.66
+      "price": 31.93,
+      "value": 10.79,
+      "pl_pct": -25.52
      },
      {
       "symbol": "AMR",
@@ -1544,9 +1546,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 159.17,
-      "price": 142.68,
-      "value": 12.99,
-      "pl_pct": -10.36
+      "price": 150.79,
+      "value": 13.73,
+      "pl_pct": -5.26
      },
      {
       "symbol": "AMTX",
@@ -1554,9 +1556,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 1.7354,
-      "price": 0.8139,
+      "price": 0.8877,
       "value": 0.0,
-      "pl_pct": -53.1
+      "pl_pct": -48.85
      },
      {
       "symbol": "AOSL",
@@ -1564,9 +1566,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 21.9,
-      "price": 23.4,
-      "value": 15.48,
-      "pl_pct": 6.85
+      "price": 23.97,
+      "value": 15.86,
+      "pl_pct": 9.45
      },
      {
       "symbol": "APPN",
@@ -1574,9 +1576,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 54.59,
-      "price": 55.45,
-      "value": 15.26,
-      "pl_pct": 1.58
+      "price": 57.09,
+      "value": 15.71,
+      "pl_pct": 4.58
      },
      {
       "symbol": "ARDT",
@@ -1584,9 +1586,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 14.65,
-      "price": 17.76,
-      "value": 18.21,
-      "pl_pct": 21.23
+      "price": 17.875,
+      "value": 18.33,
+      "pl_pct": 22.01
      },
      {
       "symbol": "ARHS",
@@ -1594,9 +1596,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 12.79,
-      "price": 10.78,
-      "value": 12.66,
-      "pl_pct": -15.72
+      "price": 10.64,
+      "value": 12.5,
+      "pl_pct": -16.81
      },
      {
       "symbol": "ASPN",
@@ -1604,9 +1606,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 5.08,
-      "price": 4.665,
-      "value": 13.79,
-      "pl_pct": -8.17
+      "price": 4.545,
+      "value": 13.44,
+      "pl_pct": -10.53
      },
      {
       "symbol": "ATNI",
@@ -1614,9 +1616,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 26.2,
-      "price": 29.62,
+      "price": 30.325,
       "value": 0.0,
-      "pl_pct": 13.05
+      "pl_pct": 15.74
      },
      {
       "symbol": "AVAV",
@@ -1624,9 +1626,9 @@
       "exit_date": "2027-01-08",
       "surprise": 111.37,
       "fill_price": 123.4,
-      "price": 140.67,
-      "value": 16.37,
-      "pl_pct": 14.0
+      "price": 140.25,
+      "value": 16.32,
+      "pl_pct": 13.65
      },
      {
       "symbol": "BBWI",
@@ -1634,9 +1636,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 18.35,
-      "price": 13.905,
-      "value": 10.94,
-      "pl_pct": -24.22
+      "price": 13.72,
+      "value": 10.8,
+      "pl_pct": -25.23
      },
      {
       "symbol": "BCRX",
@@ -1644,9 +1646,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 8.51,
-      "price": 7.085,
-      "value": 12.45,
-      "pl_pct": -16.75
+      "price": 7.115,
+      "value": 12.5,
+      "pl_pct": -16.39
      },
      {
       "symbol": "BFLY",
@@ -1654,9 +1656,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 7.34,
-      "price": 6.07,
-      "value": 12.45,
-      "pl_pct": -17.3
+      "price": 5.725,
+      "value": 11.74,
+      "pl_pct": -22.0
      },
      {
       "symbol": "BJRI",
@@ -1664,9 +1666,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 56.45,
-      "price": 65.355,
+      "price": 65.78,
       "value": 0.0,
-      "pl_pct": 15.78
+      "pl_pct": 16.53
      },
      {
       "symbol": "BKSY",
@@ -1674,9 +1676,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 18.5,
-      "price": 19.15,
-      "value": 15.55,
-      "pl_pct": 3.51
+      "price": 19.18,
+      "value": 15.57,
+      "pl_pct": 3.68
      },
      {
       "symbol": "BLZE",
@@ -1684,9 +1686,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 9.67,
-      "price": 10.2,
+      "price": 10.33,
       "value": 0.0,
-      "pl_pct": 5.48
+      "pl_pct": 6.83
      },
      {
       "symbol": "BMRN",
@@ -1694,9 +1696,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 52.56,
-      "price": 64.685,
+      "price": 63.51,
       "value": 0.0,
-      "pl_pct": 23.07
+      "pl_pct": 20.83
      },
      {
       "symbol": "BTBT",
@@ -1704,9 +1706,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 0.753,
-      "price": 0.5112,
+      "price": 0.5176,
       "value": 0.0,
-      "pl_pct": -32.11
+      "pl_pct": -31.26
      },
      {
       "symbol": "BULL",
@@ -1714,9 +1716,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 4.41,
-      "price": 3.875,
+      "price": 3.935,
       "value": 0.0,
-      "pl_pct": -12.13
+      "pl_pct": -10.77
      },
      {
       "symbol": "CALY",
@@ -1724,9 +1726,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 16.98,
-      "price": 16.79,
-      "value": 14.33,
-      "pl_pct": -1.12
+      "price": 16.935,
+      "value": 14.45,
+      "pl_pct": -0.27
      },
      {
       "symbol": "CARS",
@@ -1734,9 +1736,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 13.4,
-      "price": 16.965,
-      "value": 19.02,
-      "pl_pct": 26.6
+      "price": 16.985,
+      "value": 19.04,
+      "pl_pct": 26.75
      },
      {
       "symbol": "CDNA",
@@ -1744,9 +1746,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 82.34,
-      "price": 91.44,
+      "price": 86.46,
       "value": 0.0,
-      "pl_pct": 11.05
+      "pl_pct": 5.0
      },
      {
       "symbol": "CHPT",
@@ -1754,9 +1756,9 @@
       "exit_date": "2027-01-05",
       "surprise": 82.0,
       "fill_price": 11.44,
-      "price": 13.19,
-      "value": 17.05,
-      "pl_pct": 15.3
+      "price": 12.37,
+      "value": 15.99,
+      "pl_pct": 8.13
      },
      {
       "symbol": "CLMT",
@@ -1764,9 +1766,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 45.43,
-      "price": 28.56,
+      "price": 28.455,
       "value": 0.0,
-      "pl_pct": -37.13
+      "pl_pct": -37.37
      },
      {
       "symbol": "CLNE",
@@ -1774,9 +1776,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 1.7761,
-      "price": 1.31,
-      "value": 10.69,
-      "pl_pct": -26.24
+      "price": 1.245,
+      "value": 10.16,
+      "pl_pct": -29.9
      },
      {
       "symbol": "CMCO",
@@ -1784,9 +1786,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 18.46,
-      "price": 18.83,
+      "price": 19.175,
       "value": 0.0,
-      "pl_pct": 2.0
+      "pl_pct": 3.87
      },
      {
       "symbol": "CNC",
@@ -1794,9 +1796,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 65.98,
-      "price": 64.645,
-      "value": 14.7,
-      "pl_pct": -2.02
+      "price": 64.01,
+      "value": 14.55,
+      "pl_pct": -2.99
      },
      {
       "symbol": "CNH",
@@ -1804,9 +1806,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 12.17,
-      "price": 11.865,
-      "value": 14.31,
-      "pl_pct": -2.51
+      "price": 11.88,
+      "value": 14.33,
+      "pl_pct": -2.38
      },
      {
       "symbol": "CNO",
@@ -1814,9 +1816,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 57.25,
-      "price": 50.92,
+      "price": 50.825,
       "value": 0.0,
-      "pl_pct": -11.06
+      "pl_pct": -11.22
      },
      {
       "symbol": "CODI",
@@ -1824,9 +1826,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 12.98,
-      "price": 13.84,
-      "value": 16.02,
-      "pl_pct": 6.63
+      "price": 13.66,
+      "value": 15.81,
+      "pl_pct": 5.24
      },
      {
       "symbol": "COIN",
@@ -1834,9 +1836,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 147.43,
-      "price": 94.77,
-      "value": 9.58,
-      "pl_pct": -35.72
+      "price": 95.2099,
+      "value": 9.62,
+      "pl_pct": -35.42
      },
      {
       "symbol": "CPT",
@@ -1844,9 +1846,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 98.07,
-      "price": 98.44,
-      "value": 14.54,
-      "pl_pct": 0.38
+      "price": 98.67,
+      "value": 14.58,
+      "pl_pct": 0.61
      },
      {
       "symbol": "CSTL",
@@ -1854,9 +1856,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 34.56,
-      "price": 35.31,
-      "value": 14.8,
-      "pl_pct": 2.17
+      "price": 35.47,
+      "value": 14.87,
+      "pl_pct": 2.63
      },
      {
       "symbol": "CTRI",
@@ -1864,9 +1866,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 21.54,
-      "price": 25.14,
+      "price": 25.285,
       "value": 0.0,
-      "pl_pct": 16.71
+      "pl_pct": 17.39
      },
      {
       "symbol": "CVEO",
@@ -1874,9 +1876,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 35.5,
-      "price": 34.54,
+      "price": 34.025,
       "value": 0.0,
-      "pl_pct": -2.7
+      "pl_pct": -4.15
      },
      {
       "symbol": "DCTH",
@@ -1884,9 +1886,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 18.62,
-      "price": 20.65,
-      "value": 16.28,
-      "pl_pct": 10.9
+      "price": 20.52,
+      "value": 16.18,
+      "pl_pct": 10.2
      },
      {
       "symbol": "DEA",
@@ -1894,9 +1896,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 22.82,
-      "price": 20.75,
-      "value": 13.54,
-      "pl_pct": -9.07
+      "price": 20.83,
+      "value": 13.59,
+      "pl_pct": -8.72
      },
      {
       "symbol": "DINO",
@@ -1904,9 +1906,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 117.59,
-      "price": 87.2,
+      "price": 87.96,
       "value": 0.0,
-      "pl_pct": -25.84
+      "pl_pct": -25.2
      },
      {
       "symbol": "DOC",
@@ -1914,9 +1916,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 19.49,
-      "price": 20.485,
+      "price": 20.475,
       "value": 15.52,
-      "pl_pct": 5.11
+      "pl_pct": 5.05
      },
      {
       "symbol": "DTIL",
@@ -1924,9 +1926,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 6.94,
-      "price": 8.58,
+      "price": 8.69,
       "value": 0.0,
-      "pl_pct": 23.63
+      "pl_pct": 25.22
      },
      {
       "symbol": "ECPG",
@@ -1934,9 +1936,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 109.92,
-      "price": 96.92,
-      "value": 13.24,
-      "pl_pct": -11.83
+      "price": 99.46,
+      "value": 13.59,
+      "pl_pct": -9.52
      },
      {
       "symbol": "EGBN",
@@ -1944,9 +1946,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 29.76,
-      "price": 28.83,
+      "price": 28.57,
       "value": 0.0,
-      "pl_pct": -3.13
+      "pl_pct": -4.0
      },
      {
       "symbol": "ELF",
@@ -1954,9 +1956,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 114.0,
-      "price": 96.8,
+      "price": 95.79,
       "value": 0.0,
-      "pl_pct": -15.09
+      "pl_pct": -15.97
      },
      {
       "symbol": "ETON",
@@ -1964,9 +1966,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 58.5,
-      "price": 69.98,
+      "price": 68.645,
       "value": 0.0,
-      "pl_pct": 19.62
+      "pl_pct": 17.34
      },
      {
       "symbol": "EVGO",
@@ -1984,9 +1986,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 43.0,
-      "price": 43.63,
+      "price": 43.24,
       "value": 0.0,
-      "pl_pct": 1.47
+      "pl_pct": 0.56
      },
      {
       "symbol": "EYE",
@@ -1994,9 +1996,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 18.5,
-      "price": 18.57,
-      "value": 15.15,
-      "pl_pct": 0.38
+      "price": 18.89,
+      "value": 15.41,
+      "pl_pct": 2.11
      },
      {
       "symbol": "FBIN",
@@ -2004,9 +2006,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 48.69,
-      "price": 45.019,
-      "value": 13.82,
-      "pl_pct": -7.54
+      "price": 44.97,
+      "value": 13.81,
+      "pl_pct": -7.64
      },
      {
       "symbol": "FLGT",
@@ -2014,9 +2016,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 20.47,
-      "price": 25.17,
+      "price": 25.0,
       "value": 0.0,
-      "pl_pct": 22.96
+      "pl_pct": 22.13
      },
      {
       "symbol": "FOXA",
@@ -2024,8 +2026,8 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": null,
-      "price": 73.12,
-      "value": 6.85,
+      "price": 73.21,
+      "value": 6.86,
       "pl_pct": null
      },
      {
@@ -2034,9 +2036,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 17.16,
-      "price": 16.14,
-      "value": 13.63,
-      "pl_pct": -5.94
+      "price": 16.335,
+      "value": 13.79,
+      "pl_pct": -4.81
      },
      {
       "symbol": "FTK",
@@ -2044,9 +2046,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 29.0,
-      "price": 24.415,
+      "price": 23.71,
       "value": 0.0,
-      "pl_pct": -15.81
+      "pl_pct": -18.24
      },
      {
       "symbol": "FUN",
@@ -2054,9 +2056,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 9.19,
-      "price": 9.17,
+      "price": 8.785,
       "value": 0.0,
-      "pl_pct": -0.22
+      "pl_pct": -4.41
      },
      {
       "symbol": "GCT",
@@ -2064,9 +2066,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 64.92,
-      "price": 68.71,
-      "value": 15.9,
-      "pl_pct": 5.84
+      "price": 69.015,
+      "value": 15.97,
+      "pl_pct": 6.31
      },
      {
       "symbol": "GKOS",
@@ -2074,9 +2076,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 213.09,
-      "price": 274.02,
+      "price": 274.25,
       "value": 0.0,
-      "pl_pct": 28.59
+      "pl_pct": 28.7
      },
      {
       "symbol": "GLUE",
@@ -2084,9 +2086,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 10.48,
-      "price": 9.33,
+      "price": 9.335,
       "value": 0.0,
-      "pl_pct": -10.97
+      "pl_pct": -10.93
      },
      {
       "symbol": "GNL",
@@ -2094,9 +2096,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 7.1,
-      "price": 6.14,
-      "value": 12.99,
-      "pl_pct": -13.52
+      "price": 6.04,
+      "value": 12.78,
+      "pl_pct": -14.93
      },
      {
       "symbol": "GPRE",
@@ -2104,9 +2106,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 13.28,
-      "price": 12.65,
+      "price": 12.69,
       "value": 0.0,
-      "pl_pct": -4.74
+      "pl_pct": -4.44
      },
      {
       "symbol": "GRAL",
@@ -2114,9 +2116,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 119.95,
-      "price": 89.83,
-      "value": 11.25,
-      "pl_pct": -25.11
+      "price": 86.67,
+      "value": 10.85,
+      "pl_pct": -27.74
      },
      {
       "symbol": "H",
@@ -2124,9 +2126,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 175.1,
-      "price": 181.11,
-      "value": 15.57,
-      "pl_pct": 3.43
+      "price": 180.88,
+      "value": 15.55,
+      "pl_pct": 3.3
      },
      {
       "symbol": "HCI",
@@ -2134,9 +2136,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 208.8,
-      "price": 180.28,
-      "value": 12.97,
-      "pl_pct": -13.66
+      "price": 182.71,
+      "value": 13.14,
+      "pl_pct": -12.5
      },
      {
       "symbol": "HE",
@@ -2144,9 +2146,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 9.14,
-      "price": 7.645,
-      "value": 12.28,
-      "pl_pct": -16.36
+      "price": 7.765,
+      "value": 12.47,
+      "pl_pct": -15.04
      },
      {
       "symbol": "HG",
@@ -2154,9 +2156,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 35.33,
-      "price": 35.91,
-      "value": 15.14,
-      "pl_pct": 1.64
+      "price": 36.07,
+      "value": 15.21,
+      "pl_pct": 2.09
      },
      {
       "symbol": "HGV",
@@ -2164,9 +2166,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 36.0,
-      "price": 38.225,
-      "value": 15.98,
-      "pl_pct": 6.18
+      "price": 38.56,
+      "value": 16.12,
+      "pl_pct": 7.11
      },
      {
       "symbol": "HL",
@@ -2174,9 +2176,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 14.47,
-      "price": 11.405,
+      "price": 11.46,
       "value": 0.0,
-      "pl_pct": -21.18
+      "pl_pct": -20.8
      },
      {
       "symbol": "HMN",
@@ -2184,9 +2186,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 52.24,
-      "price": 45.395,
+      "price": 45.84,
       "value": 0.0,
-      "pl_pct": -13.1
+      "pl_pct": -12.25
      },
      {
       "symbol": "HP",
@@ -2194,9 +2196,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 33.44,
-      "price": 35.905,
+      "price": 35.795,
       "value": 0.0,
-      "pl_pct": 7.37
+      "pl_pct": 7.04
      },
      {
       "symbol": "HRTG",
@@ -2204,9 +2206,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 34.22,
-      "price": 30.09,
+      "price": 30.84,
       "value": 0.0,
-      "pl_pct": -12.07
+      "pl_pct": -9.88
      },
      {
       "symbol": "HTFL",
@@ -2214,9 +2216,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 57.94,
-      "price": 42.385,
-      "value": 10.97,
-      "pl_pct": -26.85
+      "price": 42.53,
+      "value": 11.01,
+      "pl_pct": -26.6
      },
      {
       "symbol": "HUT",
@@ -2224,9 +2226,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 53.12,
-      "price": 58.0258,
+      "price": 56.84,
       "value": 0.0,
-      "pl_pct": 9.24
+      "pl_pct": 7.0
      },
      {
       "symbol": "IDCC",
@@ -2234,9 +2236,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 339.41,
-      "price": 273.025,
-      "value": 12.11,
-      "pl_pct": -19.56
+      "price": 269.7075,
+      "value": 11.96,
+      "pl_pct": -20.54
      },
      {
       "symbol": "IMAX",
@@ -2244,9 +2246,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 53.05,
-      "price": 49.61,
+      "price": 49.33,
       "value": 0.0,
-      "pl_pct": -6.48
+      "pl_pct": -7.01
      },
      {
       "symbol": "INNV",
@@ -2254,9 +2256,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 9.6,
-      "price": 9.945,
-      "value": 15.49,
-      "pl_pct": 3.59
+      "price": 9.75,
+      "value": 15.18,
+      "pl_pct": 1.56
      },
      {
       "symbol": "INSP",
@@ -2264,9 +2266,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 62.02,
-      "price": 54.39,
-      "value": 12.95,
-      "pl_pct": -12.3
+      "price": 53.98,
+      "value": 12.86,
+      "pl_pct": -12.96
      },
      {
       "symbol": "INSW",
@@ -2274,9 +2276,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 99.47,
-      "price": 105.82,
+      "price": 107.26,
       "value": 0.0,
-      "pl_pct": 6.38
+      "pl_pct": 7.83
      },
      {
       "symbol": "INTT",
@@ -2284,9 +2286,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 13.35,
-      "price": 11.615,
+      "price": 11.29,
       "value": 0.0,
-      "pl_pct": -13.0
+      "pl_pct": -15.43
      },
      {
       "symbol": "IPI",
@@ -2294,9 +2296,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 27.99,
-      "price": 32.21,
+      "price": 31.51,
       "value": 0.0,
-      "pl_pct": 15.08
+      "pl_pct": 12.58
      },
      {
       "symbol": "IVT",
@@ -2304,9 +2306,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 30.81,
-      "price": 30.1,
-      "value": 14.72,
-      "pl_pct": -2.3
+      "price": 30.4,
+      "value": 14.87,
+      "pl_pct": -1.33
      },
      {
       "symbol": "KROS",
@@ -2314,9 +2316,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 9.74,
-      "price": 11.755,
-      "value": 17.49,
-      "pl_pct": 20.69
+      "price": 11.93,
+      "value": 17.75,
+      "pl_pct": 22.48
      },
      {
       "symbol": "KTB",
@@ -2324,9 +2326,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 76.95,
-      "price": 71.21,
-      "value": 13.9,
-      "pl_pct": -7.46
+      "price": 70.675,
+      "value": 13.8,
+      "pl_pct": -8.15
      },
      {
       "symbol": "LASR",
@@ -2334,9 +2336,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 37.55,
-      "price": 44.25,
+      "price": 44.045,
       "value": 0.0,
-      "pl_pct": 17.84
+      "pl_pct": 17.3
      },
      {
       "symbol": "LAUR",
@@ -2344,9 +2346,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 37.51,
-      "price": 33.875,
+      "price": 34.26,
       "value": 0.0,
-      "pl_pct": -9.69
+      "pl_pct": -8.66
      },
      {
       "symbol": "LCUT",
@@ -2354,9 +2356,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 8.92,
-      "price": 6.57,
-      "value": 11.06,
-      "pl_pct": -26.35
+      "price": 6.295,
+      "value": 10.6,
+      "pl_pct": -29.43
      },
      {
       "symbol": "LEGH",
@@ -2364,9 +2366,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 37.34,
-      "price": 26.51,
-      "value": 10.66,
-      "pl_pct": -29.0
+      "price": 26.71,
+      "value": 10.74,
+      "pl_pct": -28.47
      },
      {
       "symbol": "LGN",
@@ -2374,9 +2376,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 36.38,
-      "price": 40.25,
+      "price": 40.05,
       "value": 0.0,
-      "pl_pct": 10.64
+      "pl_pct": 10.09
      },
      {
       "symbol": "LION",
@@ -2384,9 +2386,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 12.56,
-      "price": 13.105,
+      "price": 13.17,
       "value": 0.0,
-      "pl_pct": 4.34
+      "pl_pct": 4.86
      },
      {
       "symbol": "LPX",
@@ -2394,9 +2396,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 78.0,
-      "price": 67.28,
-      "value": 12.74,
-      "pl_pct": -13.74
+      "price": 67.91,
+      "value": 12.86,
+      "pl_pct": -12.94
      },
      {
       "symbol": "LULU",
@@ -2404,9 +2406,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 92.99,
-      "price": 89.845,
+      "price": 91.37,
       "value": 0.0,
-      "pl_pct": -3.38
+      "pl_pct": -1.74
      },
      {
       "symbol": "LUNR",
@@ -2414,9 +2416,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 14.36,
-      "price": 10.42,
-      "value": 10.95,
-      "pl_pct": -27.44
+      "price": 10.14,
+      "value": 10.66,
+      "pl_pct": -29.39
      },
      {
       "symbol": "LXRX",
@@ -2424,9 +2426,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 1.52,
-      "price": 1.795,
-      "value": 17.74,
-      "pl_pct": 18.09
+      "price": 1.815,
+      "value": 17.94,
+      "pl_pct": 19.41
      },
      {
       "symbol": "M",
@@ -2434,9 +2436,9 @@
       "exit_date": "2026-12-31",
       "surprise": 64.56,
       "fill_price": 23.27,
-      "price": 17.8,
-      "value": 11.25,
-      "pl_pct": -23.51
+      "price": 17.905,
+      "value": 11.32,
+      "pl_pct": -23.06
      },
      {
       "symbol": "MAC",
@@ -2444,9 +2446,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 25.51,
-      "price": 22.91,
-      "value": 13.49,
-      "pl_pct": -10.19
+      "price": 22.88,
+      "value": 13.47,
+      "pl_pct": -10.31
      },
      {
       "symbol": "MBC",
@@ -2454,9 +2456,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 6.63,
-      "price": 5.32,
+      "price": 5.305,
       "value": 0.0,
-      "pl_pct": -19.76
+      "pl_pct": -19.98
      },
      {
       "symbol": "MQ",
@@ -2464,9 +2466,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 16.97,
-      "price": 16.48,
+      "price": 16.285,
       "value": 0.0,
-      "pl_pct": -2.89
+      "pl_pct": -4.04
      },
      {
       "symbol": "MRNA",
@@ -2474,9 +2476,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 245.0,
-      "price": 246.64,
-      "value": 14.59,
-      "pl_pct": 0.67
+      "price": 249.055,
+      "value": 14.73,
+      "pl_pct": 1.66
      },
      {
       "symbol": "NRG",
@@ -2484,9 +2486,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 93.5,
-      "price": 106.6,
+      "price": 106.81,
       "value": 0.0,
-      "pl_pct": 14.01
+      "pl_pct": 14.24
      },
      {
       "symbol": "NTGR",
@@ -2494,9 +2496,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 21.11,
-      "price": 23.045,
+      "price": 22.93,
       "value": 0.0,
-      "pl_pct": 9.17
+      "pl_pct": 8.62
      },
      {
       "symbol": "NVCR",
@@ -2504,9 +2506,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 12.92,
-      "price": 13.165,
-      "value": 15.34,
-      "pl_pct": 1.9
+      "price": 13.115,
+      "value": 15.28,
+      "pl_pct": 1.51
      },
      {
       "symbol": "NVRI",
@@ -2514,9 +2516,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 22.0,
-      "price": 23.85,
+      "price": 23.93,
       "value": 0.0,
-      "pl_pct": 8.41
+      "pl_pct": 8.77
      },
      {
       "symbol": "OFIX",
@@ -2524,9 +2526,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 7.01,
-      "price": 6.1699,
+      "price": 6.19,
       "value": 0.0,
-      "pl_pct": -11.98
+      "pl_pct": -11.7
      },
      {
       "symbol": "OLED",
@@ -2534,9 +2536,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 92.98,
-      "price": 73.72,
-      "value": 11.93,
-      "pl_pct": -20.71
+      "price": 74.465,
+      "value": 12.05,
+      "pl_pct": -19.91
      },
      {
       "symbol": "OPTU",
@@ -2544,9 +2546,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 0.6034,
-      "price": 0.5204,
+      "price": 0.5363,
       "value": 0.0,
-      "pl_pct": -13.76
+      "pl_pct": -11.12
      },
      {
       "symbol": "ORA",
@@ -2554,9 +2556,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 93.1,
-      "price": 89.445,
-      "value": 14.43,
-      "pl_pct": -3.93
+      "price": 88.265,
+      "value": 14.24,
+      "pl_pct": -5.19
      },
      {
       "symbol": "OSCR",
@@ -2564,9 +2566,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 34.53,
-      "price": 26.525,
+      "price": 26.44,
       "value": 0.0,
-      "pl_pct": -23.18
+      "pl_pct": -23.43
      },
      {
       "symbol": "PANL",
@@ -2574,9 +2576,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 8.15,
-      "price": 9.36,
+      "price": 9.35,
       "value": 0.0,
-      "pl_pct": 14.85
+      "pl_pct": 14.72
      },
      {
       "symbol": "PARR",
@@ -2584,9 +2586,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 73.35,
-      "price": 64.06,
+      "price": 64.64,
       "value": 0.0,
-      "pl_pct": -12.67
+      "pl_pct": -11.87
      },
      {
       "symbol": "PEB",
@@ -2594,9 +2596,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 21.2,
-      "price": 19.98,
+      "price": 20.105,
       "value": 0.0,
-      "pl_pct": -5.75
+      "pl_pct": -5.17
      },
      {
       "symbol": "PENN",
@@ -2604,9 +2606,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 17.03,
-      "price": 18.345,
-      "value": 16.18,
-      "pl_pct": 7.72
+      "price": 17.545,
+      "value": 15.47,
+      "pl_pct": 3.02
      },
      {
       "symbol": "PII",
@@ -2614,9 +2616,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 59.59,
-      "price": 58.47,
+      "price": 59.26,
       "value": 0.0,
-      "pl_pct": -1.88
+      "pl_pct": -0.55
      },
      {
       "symbol": "PRIM",
@@ -2624,9 +2626,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 84.45,
-      "price": 73.32,
-      "value": 12.98,
-      "pl_pct": -13.18
+      "price": 72.93,
+      "value": 12.91,
+      "pl_pct": -13.64
      },
      {
       "symbol": "PRVA",
@@ -2634,9 +2636,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 23.14,
-      "price": 27.255,
+      "price": 26.77,
       "value": 0.0,
-      "pl_pct": 17.78
+      "pl_pct": 15.69
      },
      {
       "symbol": "PTEN",
@@ -2644,9 +2646,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 12.6,
-      "price": 10.62,
+      "price": 10.595,
       "value": 0.0,
-      "pl_pct": -15.71
+      "pl_pct": -15.91
      },
      {
       "symbol": "QDEL",
@@ -2654,9 +2656,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 14.64,
-      "price": 7.95,
-      "value": 8.12,
-      "pl_pct": -45.7
+      "price": 8.485,
+      "value": 8.66,
+      "pl_pct": -42.04
      },
      {
       "symbol": "REAL",
@@ -2664,9 +2666,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 11.25,
-      "price": 13.35,
+      "price": 13.62,
       "value": 0.0,
-      "pl_pct": 18.67
+      "pl_pct": 21.07
      },
      {
       "symbol": "RELY",
@@ -2674,9 +2676,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 22.46,
-      "price": 27.18,
+      "price": 26.32,
       "value": 0.0,
-      "pl_pct": 21.02
+      "pl_pct": 17.19
      },
      {
       "symbol": "RGNX",
@@ -2684,9 +2686,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 7.4,
-      "price": 6.93,
-      "value": 14.07,
-      "pl_pct": -6.35
+      "price": 6.71,
+      "value": 13.62,
+      "pl_pct": -9.32
      },
      {
       "symbol": "RHP",
@@ -2694,9 +2696,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 132.38,
-      "price": 128.15,
-      "value": 14.3,
-      "pl_pct": -3.2
+      "price": 129.095,
+      "value": 14.4,
+      "pl_pct": -2.48
      },
      {
       "symbol": "RIOT",
@@ -2704,9 +2706,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 15.6,
-      "price": 16.795,
+      "price": 17.105,
       "value": 0.0,
-      "pl_pct": 7.66
+      "pl_pct": 9.65
      },
      {
       "symbol": "RLJ",
@@ -2714,9 +2716,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 12.35,
-      "price": 11.795,
+      "price": 11.84,
       "value": 0.0,
-      "pl_pct": -4.49
+      "pl_pct": -4.13
      },
      {
       "symbol": "RNA",
@@ -2724,9 +2726,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 7.71,
-      "price": 6.92,
+      "price": 6.65,
       "value": 0.0,
-      "pl_pct": -10.25
+      "pl_pct": -13.75
      },
      {
       "symbol": "ROIV",
@@ -2734,9 +2736,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 39.56,
-      "price": 41.985,
-      "value": 15.58,
-      "pl_pct": 6.13
+      "price": 42.11,
+      "value": 15.63,
+      "pl_pct": 6.45
      },
      {
       "symbol": "RUN",
@@ -2744,9 +2746,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 10.5,
-      "price": 7.99,
+      "price": 7.885,
       "value": 0.0,
-      "pl_pct": -23.9
+      "pl_pct": -24.9
      },
      {
       "symbol": "SABR",
@@ -2754,9 +2756,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 1.96,
-      "price": 1.685,
+      "price": 1.775,
       "value": 0.0,
-      "pl_pct": -14.03
+      "pl_pct": -9.44
      },
      {
       "symbol": "SBGI",
@@ -2764,9 +2766,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 14.59,
-      "price": 18.47,
+      "price": 18.15,
       "value": 0.0,
-      "pl_pct": 26.59
+      "pl_pct": 24.4
      },
      {
       "symbol": "SEDG",
@@ -2774,9 +2776,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 32.88,
-      "price": 20.64,
-      "value": 9.38,
-      "pl_pct": -37.23
+      "price": 20.53,
+      "value": 9.33,
+      "pl_pct": -37.56
      },
      {
       "symbol": "SEI",
@@ -2784,9 +2786,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 55.56,
-      "price": 69.58,
+      "price": 68.755,
       "value": 0.0,
-      "pl_pct": 25.23
+      "pl_pct": 23.75
      },
      {
       "symbol": "SFIX",
@@ -2794,9 +2796,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 2.798,
-      "price": 3.545,
-      "value": 17.78,
-      "pl_pct": 26.7
+      "price": 3.785,
+      "value": 18.98,
+      "pl_pct": 35.28
      },
      {
       "symbol": "SHAZ",
@@ -2804,9 +2806,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 19.51,
-      "price": 29.35,
-      "value": 21.87,
-      "pl_pct": 50.44
+      "price": 29.01,
+      "value": 21.62,
+      "pl_pct": 48.69
      },
      {
       "symbol": "SLG",
@@ -2814,9 +2816,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 46.04,
-      "price": 51.345,
-      "value": 16.68,
-      "pl_pct": 11.52
+      "price": 51.095,
+      "value": 16.6,
+      "pl_pct": 10.98
      },
      {
       "symbol": "SUPN",
@@ -2824,9 +2826,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 42.07,
-      "price": 33.21,
-      "value": 11.76,
-      "pl_pct": -21.06
+      "price": 33.445,
+      "value": 11.85,
+      "pl_pct": -20.5
      },
      {
       "symbol": "SXC",
@@ -2834,9 +2836,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 10.82,
-      "price": 10.35,
-      "value": 14.35,
-      "pl_pct": -4.34
+      "price": 10.625,
+      "value": 14.73,
+      "pl_pct": -1.8
      },
      {
       "symbol": "TALO",
@@ -2844,9 +2846,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 15.78,
-      "price": 14.0633,
-      "value": 13.32,
-      "pl_pct": -10.88
+      "price": 13.8,
+      "value": 13.07,
+      "pl_pct": -12.55
      },
      {
       "symbol": "TARS",
@@ -2854,9 +2856,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 74.01,
-      "price": 76.5,
-      "value": 15.45,
-      "pl_pct": 3.36
+      "price": 79.41,
+      "value": 16.04,
+      "pl_pct": 7.3
      },
      {
       "symbol": "TBI",
@@ -2864,9 +2866,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 13.48,
-      "price": 12.45,
+      "price": 12.76,
       "value": 0.0,
-      "pl_pct": -7.64
+      "pl_pct": -5.34
      },
      {
       "symbol": "TDS",
@@ -2874,9 +2876,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 31.91,
-      "price": 34.565,
-      "value": 15.7,
-      "pl_pct": 8.32
+      "price": 35.01,
+      "value": 15.9,
+      "pl_pct": 9.71
      },
      {
       "symbol": "TITN",
@@ -2884,9 +2886,9 @@
       "exit_date": "2026-12-23",
       "surprise": 195.24,
       "fill_price": 22.65,
-      "price": 19.855,
-      "value": 12.3,
-      "pl_pct": -12.34
+      "price": 19.66,
+      "value": 12.18,
+      "pl_pct": -13.2
      },
      {
       "symbol": "TMDX",
@@ -2894,9 +2896,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 78.9,
-      "price": 97.385,
+      "price": 96.57,
       "value": 0.0,
-      "pl_pct": 23.43
+      "pl_pct": 22.4
      },
      {
       "symbol": "TNDM",
@@ -2904,9 +2906,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 15.57,
-      "price": 17.06,
-      "value": 15.88,
-      "pl_pct": 9.57
+      "price": 16.525,
+      "value": 15.38,
+      "pl_pct": 6.13
      },
      {
       "symbol": "TNET",
@@ -2914,9 +2916,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 71.86,
-      "price": 61.686,
+      "price": 60.57,
       "value": 0.0,
-      "pl_pct": -14.16
+      "pl_pct": -15.71
      },
      {
       "symbol": "TTI",
@@ -2924,9 +2926,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 6.03,
-      "price": 5.615,
-      "value": 13.75,
-      "pl_pct": -6.88
+      "price": 5.635,
+      "value": 13.8,
+      "pl_pct": -6.55
      },
      {
       "symbol": "TXG",
@@ -2934,9 +2936,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 57.89,
-      "price": 70.29,
+      "price": 68.68,
       "value": 0.0,
-      "pl_pct": 21.42
+      "pl_pct": 18.64
      },
      {
       "symbol": "UDR",
@@ -2944,9 +2946,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 35.47,
-      "price": 37.39,
+      "price": 37.435,
       "value": 0.0,
-      "pl_pct": 5.41
+      "pl_pct": 5.54
      },
      {
       "symbol": "UGI",
@@ -2954,9 +2956,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 37.0,
-      "price": 31.77,
+      "price": 31.965,
       "value": 0.0,
-      "pl_pct": -14.14
+      "pl_pct": -13.61
      },
      {
       "symbol": "ULH",
@@ -2964,9 +2966,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 19.28,
-      "price": 23.04,
-      "value": 17.81,
-      "pl_pct": 19.5
+      "price": 22.56,
+      "value": 17.43,
+      "pl_pct": 17.01
      },
      {
       "symbol": "VCEL",
@@ -2974,9 +2976,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 50.54,
-      "price": 61.56,
+      "price": 61.86,
       "value": 0.0,
-      "pl_pct": 21.8
+      "pl_pct": 22.4
      },
      {
       "symbol": "VIA",
@@ -2984,9 +2986,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 35.0,
-      "price": 42.35,
-      "value": 17.76,
-      "pl_pct": 21.0
+      "price": 42.45,
+      "value": 17.8,
+      "pl_pct": 21.29
      },
      {
       "symbol": "VRNS",
@@ -2994,9 +2996,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 48.85,
-      "price": 49.7439,
-      "value": 15.22,
-      "pl_pct": 1.83
+      "price": 49.59,
+      "value": 15.18,
+      "pl_pct": 1.51
      },
      {
       "symbol": "VSNT",
@@ -3004,9 +3006,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 32.21,
-      "price": 40.02,
+      "price": 41.145,
       "value": 0.0,
-      "pl_pct": 24.25
+      "pl_pct": 27.74
      },
      {
       "symbol": "WLTH",
@@ -3014,9 +3016,9 @@
       "exit_date": "2027-01-05",
       "surprise": 53.81,
       "fill_price": 10.41,
-      "price": 9.8,
-      "value": 13.92,
-      "pl_pct": -5.86
+      "price": 9.89,
+      "value": 14.05,
+      "pl_pct": -5.0
      },
      {
       "symbol": "WRLD",
@@ -3024,9 +3026,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 178.32,
-      "price": 125.555,
+      "price": 121.42,
       "value": 0.0,
-      "pl_pct": -29.59
+      "pl_pct": -31.91
      },
      {
       "symbol": "WTI",
@@ -3034,9 +3036,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 4.12,
-      "price": 2.825,
-      "value": 10.22,
-      "pl_pct": -31.43
+      "price": 2.735,
+      "value": 9.89,
+      "pl_pct": -33.62
      },
      {
       "symbol": "WWW",
@@ -3044,9 +3046,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 21.93,
-      "price": 23.13,
+      "price": 22.84,
       "value": 0.0,
-      "pl_pct": 5.47
+      "pl_pct": 4.15
      },
      {
       "symbol": "WY",
@@ -3054,9 +3056,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 19.98,
-      "price": 18.815,
-      "value": 14.03,
-      "pl_pct": -5.83
+      "price": 18.88,
+      "value": 14.08,
+      "pl_pct": -5.51
      },
      {
       "symbol": "XHR",
@@ -3064,9 +3066,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 21.77,
-      "price": 20.16,
-      "value": 13.68,
-      "pl_pct": -7.4
+      "price": 20.19,
+      "value": 13.7,
+      "pl_pct": -7.26
      },
      {
       "symbol": "XNCR",
@@ -3074,9 +3076,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 35.57,
-      "price": 37.49,
-      "value": 15.83,
-      "pl_pct": 5.4
+      "price": 36.275,
+      "value": 15.32,
+      "pl_pct": 1.98
      },
      {
       "symbol": "XRX",
@@ -3084,9 +3086,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 1.8211,
-      "price": 1.145,
-      "value": 9.46,
-      "pl_pct": -37.13
+      "price": 1.305,
+      "value": 10.78,
+      "pl_pct": -28.34
      },
      {
       "symbol": "ZUMZ",
@@ -3094,9 +3096,9 @@
       "exit_date": "2027-01-05",
       "surprise": 285.71,
       "fill_price": 12.75,
-      "price": 11.01,
-      "value": 12.77,
-      "pl_pct": -13.65
+      "price": 11.11,
+      "value": 12.89,
+      "pl_pct": -12.86
      }
     ],
     "missed_late": [
@@ -3308,13 +3310,13 @@
     "status": "live",
     "started": "2026-10-16",
     "start_equity": 3000.0,
-    "equity": 2498.15,
-    "return_pct": -16.73,
+    "equity": 2529.27,
+    "return_pct": -15.69,
     "cash": -753.47,
     "spy_value": 0.0,
     "open_positions": 15,
-    "last_run": "2026-12-22T09:55:00-05:00",
-    "last_phase": "morning",
+    "last_run": "2026-12-22T15:40:44-05:00",
+    "last_phase": "close",
     "error": null,
     "missing": [],
     "unexpected": [
@@ -3330,48 +3332,48 @@
     "holdings": {
      "AMD": {
       "qty": 0.382599,
-      "price": 464.93,
-      "value": 177.88
+      "price": 471.2,
+      "value": 180.28
      },
      "AMN": {
       "qty": 4.792845,
-      "price": 31.87,
-      "value": 152.75
+      "price": 31.93,
+      "value": 153.04
      },
      "CBRL": {
       "qty": 2.189583,
-      "price": 64.99,
-      "value": 142.3
+      "price": 62.43,
+      "value": 136.7
      },
      "COHU": {
       "qty": 3.841983,
-      "price": 39.0,
-      "value": 149.84
+      "price": 39.4,
+      "value": 151.37
      },
      "DELL": {
       "qty": 0.50198,
-      "price": 336.33,
-      "value": 168.83
+      "price": 346.39,
+      "value": 173.88
      },
      "DOCN": {
       "qty": 0.0,
-      "price": 79.65,
+      "price": 81.31,
       "value": 0.0
      },
      "FORM": {
       "qty": 0.0,
-      "price": 75.22,
+      "price": 75.06,
       "value": 0.0
      },
      "HPE": {
       "qty": 3.671323,
-      "price": 47.36,
-      "value": 173.87
+      "price": 48.27,
+      "value": 177.21
      },
      "INTC": {
       "qty": 3.070838,
-      "price": 55.6294,
-      "value": 170.83
+      "price": 56.445,
+      "value": 173.33
      },
      "IRDM": {
       "qty": 3.6942,
@@ -3380,73 +3382,73 @@
      },
      "LITE": {
       "qty": 0.294396,
-      "price": 629.05,
-      "value": 185.19
+      "price": 626.9,
+      "value": 184.56
      },
      "MRNA": {
       "qty": 0.696578,
-      "price": 246.98,
-      "value": 172.04
+      "price": 249.055,
+      "value": 173.49
      },
      "MRVL": {
       "qty": 0.0,
-      "price": 160.39,
+      "price": 159.8,
       "value": 0.0
      },
      "MU": {
       "qty": 0.240482,
-      "price": 758.29,
-      "value": 182.36
+      "price": 770.905,
+      "value": 185.39
      },
      "MXL": {
       "qty": 3.414063,
-      "price": 47.03,
-      "value": 160.56
+      "price": 48.14,
+      "value": 164.35
      },
      "OKTA": {
       "qty": 0.795911,
-      "price": 219.575,
-      "value": 174.76
+      "price": 224.45,
+      "value": 178.64
      },
      "PENG": {
       "qty": 3.89684,
-      "price": 38.8482,
+      "price": 38.85,
       "value": 151.39
      },
      "RNG": {
       "qty": 2.402972,
-      "price": 69.45,
-      "value": 166.89
+      "price": 71.085,
+      "value": 170.82
      },
      "SNDK": {
       "qty": 1.879023,
-      "price": 85.11,
-      "value": 159.92
+      "price": 85.9386,
+      "value": 161.48
      },
      "SPY": {
       "qty": 0.0,
-      "price": 726.85,
+      "price": 727.77,
       "value": 0.0
      },
      "STX": {
       "qty": 0.291464,
-      "price": 571.62,
-      "value": 166.61
+      "price": 587.75,
+      "value": 171.31
      },
      "VIAV": {
       "qty": 6.700477,
-      "price": 34.315,
-      "value": 229.93
+      "price": 34.1,
+      "value": 228.49
      },
      "VICR": {
       "qty": 0.0,
-      "price": 131.9,
+      "price": 131.43,
       "value": 0.0
      },
      "WDC": {
       "qty": 0.539802,
-      "price": 346.4,
-      "value": 186.99
+      "price": 348.26,
+      "value": 187.99
      }
     },
     "positions": [
@@ -3456,9 +3458,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 439.52,
-      "price": 464.93,
-      "value": 177.88,
-      "pl_pct": 5.78
+      "price": 471.2,
+      "value": 180.28,
+      "pl_pct": 7.21
      },
      {
       "symbol": "AMN",
@@ -3466,9 +3468,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 35.0856,
-      "price": 31.87,
-      "value": 152.75,
-      "pl_pct": -9.17
+      "price": 31.93,
+      "value": 153.04,
+      "pl_pct": -8.99
      },
      {
       "symbol": "CBRL",
@@ -3476,9 +3478,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 76.8,
-      "price": 64.99,
-      "value": 142.3,
-      "pl_pct": -15.38
+      "price": 62.43,
+      "value": 136.7,
+      "pl_pct": -18.71
      },
      {
       "symbol": "COHU",
@@ -3486,9 +3488,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 51.45,
-      "price": 39.0,
-      "value": 149.84,
-      "pl_pct": -24.2
+      "price": 39.4,
+      "value": 151.37,
+      "pl_pct": -23.42
      },
      {
       "symbol": "DELL",
@@ -3496,9 +3498,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 335.0,
-      "price": 336.33,
-      "value": 168.83,
-      "pl_pct": 0.4
+      "price": 346.39,
+      "value": 173.88,
+      "pl_pct": 3.4
      },
      {
       "symbol": "DOCN",
@@ -3506,9 +3508,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 90.9,
-      "price": 79.65,
+      "price": 81.31,
       "value": 0.0,
-      "pl_pct": -12.38
+      "pl_pct": -10.55
      },
      {
       "symbol": "FORM",
@@ -3516,9 +3518,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 90.0,
-      "price": 75.22,
+      "price": 75.06,
       "value": 0.0,
-      "pl_pct": -16.42
+      "pl_pct": -16.6
      },
      {
       "symbol": "HPE",
@@ -3526,9 +3528,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 45.8037,
-      "price": 47.36,
-      "value": 173.87,
-      "pl_pct": 3.4
+      "price": 48.27,
+      "value": 177.21,
+      "pl_pct": 5.38
      },
      {
       "symbol": "INTC",
@@ -3536,9 +3538,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 64.3701,
-      "price": 55.6294,
-      "value": 170.83,
-      "pl_pct": -13.58
+      "price": 56.445,
+      "value": 173.33,
+      "pl_pct": -12.31
      },
      {
       "symbol": "IRDM",
@@ -3556,9 +3558,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 568.58,
-      "price": 629.05,
-      "value": 185.19,
-      "pl_pct": 10.64
+      "price": 626.9,
+      "value": 184.56,
+      "pl_pct": 10.26
      },
      {
       "symbol": "MRNA",
@@ -3566,9 +3568,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 224.0,
-      "price": 246.98,
-      "value": 172.04,
-      "pl_pct": 10.26
+      "price": 249.055,
+      "value": 173.49,
+      "pl_pct": 11.19
      },
      {
       "symbol": "MRVL",
@@ -3576,9 +3578,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 191.77,
-      "price": 160.39,
+      "price": 159.8,
       "value": 0.0,
-      "pl_pct": -16.36
+      "pl_pct": -16.67
      },
      {
       "symbol": "MU",
@@ -3586,9 +3588,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 707.92,
-      "price": 758.29,
-      "value": 182.36,
-      "pl_pct": 7.12
+      "price": 770.905,
+      "value": 185.39,
+      "pl_pct": 8.9
      },
      {
       "symbol": "MXL",
@@ -3596,9 +3598,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 49.3,
-      "price": 47.03,
-      "value": 160.56,
-      "pl_pct": -4.6
+      "price": 48.14,
+      "value": 164.35,
+      "pl_pct": -2.35
      },
      {
       "symbol": "OKTA",
@@ -3606,9 +3608,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 211.28,
-      "price": 219.575,
-      "value": 174.76,
-      "pl_pct": 3.93
+      "price": 224.45,
+      "value": 178.64,
+      "pl_pct": 6.23
      },
      {
       "symbol": "PENG",
@@ -3616,9 +3618,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 43.1529,
-      "price": 38.8482,
+      "price": 38.85,
       "value": 151.39,
-      "pl_pct": -9.98
+      "pl_pct": -9.97
      },
      {
       "symbol": "RNG",
@@ -3626,9 +3628,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 69.98,
-      "price": 69.45,
-      "value": 166.89,
-      "pl_pct": -0.76
+      "price": 71.085,
+      "value": 170.82,
+      "pl_pct": 1.58
      },
      {
       "symbol": "SNDK",
@@ -3636,9 +3638,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 89.56,
-      "price": 85.11,
-      "value": 159.92,
-      "pl_pct": -4.97
+      "price": 85.9386,
+      "value": 161.48,
+      "pl_pct": -4.04
      },
      {
       "symbol": "STX",
@@ -3646,9 +3648,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 645.87,
-      "price": 571.62,
-      "value": 166.61,
-      "pl_pct": -11.5
+      "price": 587.75,
+      "value": 171.31,
+      "pl_pct": -9.0
      },
      {
       "symbol": "VIAV",
@@ -3656,9 +3658,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 29.5009,
-      "price": 34.315,
-      "value": 229.93,
-      "pl_pct": 16.32
+      "price": 34.1,
+      "value": 228.49,
+      "pl_pct": 15.59
      },
      {
       "symbol": "VICR",
@@ -3666,9 +3668,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 193.62,
-      "price": 131.9,
+      "price": 131.43,
       "value": 0.0,
-      "pl_pct": -31.88
+      "pl_pct": -32.12
      },
      {
       "symbol": "WDC",
@@ -3676,9 +3678,9 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": 366.19,
-      "price": 346.4,
-      "value": 186.99,
-      "pl_pct": -5.4
+      "price": 348.26,
+      "value": 187.99,
+      "pl_pct": -4.9
      }
     ],
     "missed_late": [],
@@ -3835,26 +3837,26 @@
     "status": "live",
     "started": "2026-10-16",
     "start_equity": 3000.0,
-    "equity": 2825.79,
-    "return_pct": -5.81,
+    "equity": 2832.21,
+    "return_pct": -5.59,
     "cash": 60.78,
-    "spy_value": 2834.04,
+    "spy_value": 2837.67,
     "open_positions": 0,
-    "last_run": "2026-12-22T09:55:00-05:00",
-    "last_phase": "morning",
+    "last_run": "2026-12-22T15:40:44-05:00",
+    "last_phase": "close",
     "error": null,
     "missing": [],
     "unexpected": [],
     "holdings": {
      "ESOA": {
       "qty": -8.0,
-      "price": 8.6297,
-      "value": -69.04
+      "price": 8.28,
+      "value": -66.24
      },
      "SPY": {
       "qty": 3.89913,
-      "price": 726.84,
-      "value": 2834.04
+      "price": 727.77,
+      "value": 2837.67
      }
     },
     "positions": [
@@ -3864,8 +3866,8 @@
       "exit_date": null,
       "surprise": null,
       "fill_price": null,
-      "price": 8.6297,
-      "value": -69.04,
+      "price": 8.28,
+      "value": -66.24,
       "pl_pct": null
      }
     ],
@@ -4469,8 +4471,8 @@
     "nasdaq_surprise_pct": 93.48,
     "counts_in_forward_test": "yes",
     "fill_price": 123.4,
-    "price": 140.67,
-    "pl_pct": 14.0
+    "price": 140.25,
+    "pl_pct": 13.65
    },
    {
     "ticker": "ZUMZ",
@@ -4487,8 +4489,8 @@
     "nasdaq_surprise_pct": 114.29,
     "counts_in_forward_test": "yes",
     "fill_price": 12.75,
-    "price": 11.01,
-    "pl_pct": -13.65
+    "price": 11.11,
+    "pl_pct": -12.86
    },
    {
     "ticker": "WLTH",
@@ -4505,8 +4507,8 @@
     "nasdaq_surprise_pct": 77.78,
     "counts_in_forward_test": "yes",
     "fill_price": 10.41,
-    "price": 9.8,
-    "pl_pct": -5.86
+    "price": 9.89,
+    "pl_pct": -5.0
    },
    {
     "ticker": "CHPT",
@@ -4523,8 +4525,8 @@
     "nasdaq_surprise_pct": 62.63,
     "counts_in_forward_test": "yes",
     "fill_price": 11.44,
-    "price": 13.19,
-    "pl_pct": 15.3
+    "price": 12.37,
+    "pl_pct": 8.13
    },
    {
     "ticker": "M",
@@ -4541,8 +4543,8 @@
     "nasdaq_surprise_pct": 62.5,
     "counts_in_forward_test": "yes",
     "fill_price": 23.27,
-    "price": 17.8,
-    "pl_pct": -23.51
+    "price": 17.905,
+    "pl_pct": -23.06
    },
    {
     "ticker": "TITN",
@@ -4559,8 +4561,8 @@
     "nasdaq_surprise_pct": 162.5,
     "counts_in_forward_test": "yes",
     "fill_price": 22.65,
-    "price": 19.855,
-    "pl_pct": -12.34
+    "price": 19.66,
+    "pl_pct": -13.2
    },
    {
     "ticker": "BULL",
@@ -7540,8 +7542,8 @@
    "current": {
     "hold_sessions": 21,
     "slot_pct": 0.75,
-    "return_pct": -4.19,
-    "spy_pct": -6.15,
+    "return_pct": -4.21,
+    "spy_pct": -6.16,
     "excess_pct": 1.95,
     "max_drawdown_pct": -11.36,
     "trades": 149,
@@ -7597,14 +7599,14 @@
      -5.72,
      -4.29,
      -3.74,
-     -4.19
+     -4.21
     ]
    },
    "fast": {
     "hold_sessions": 5,
     "slot_pct": 8.0,
-    "return_pct": 2.17,
-    "spy_pct": -6.15,
+    "return_pct": 2.15,
+    "spy_pct": -6.16,
     "excess_pct": 8.32,
     "max_drawdown_pct": -13.44,
     "trades": 68,
@@ -7660,7 +7662,7 @@
      0.62,
      2.1,
      2.68,
-     2.17
+     2.15
     ]
    },
    "dates": [
@@ -7767,7 +7769,7 @@
     -7.58,
     -6.21,
     -5.69,
-    -6.15
+    -6.16
    ]
   },
   "events": [
@@ -13985,33 +13987,33 @@
     "entry_date": "2026-10-01",
     "exit_date": "2027-10-04",
     "closed": false,
-    "as_of": "2026-12-21",
-    "decile_pct": -9.381,
-    "top1pct_pct": -15.309,
-    "pool_pct": 0.82,
-    "spy_pct": -3.99
+    "as_of": "2026-12-22",
+    "decile_pct": -10.814,
+    "top1pct_pct": -18.437,
+    "pool_pct": 0.597,
+    "spy_pct": -4.464
    },
    {
     "month": "2026-11",
     "entry_date": "2026-11-02",
     "exit_date": "2027-11-03",
     "closed": false,
-    "as_of": "2026-12-21",
-    "decile_pct": -3.658,
-    "top1pct_pct": -10.436,
-    "pool_pct": -3.788,
-    "spy_pct": -3.369
+    "as_of": "2026-12-22",
+    "decile_pct": -5.756,
+    "top1pct_pct": -15.194,
+    "pool_pct": -4.113,
+    "spy_pct": -3.846
    },
    {
     "month": "2026-12",
     "entry_date": "2026-12-01",
     "exit_date": "2027-12-02",
     "closed": false,
-    "as_of": "2026-12-21",
-    "decile_pct": 1.175,
-    "top1pct_pct": 4.104,
-    "pool_pct": -2.395,
-    "spy_pct": -0.225
+    "as_of": "2026-12-22",
+    "decile_pct": -0.539,
+    "top1pct_pct": 0.617,
+    "pool_pct": -2.771,
+    "spy_pct": -0.718
    }
   ],
   "annual_summary": {
