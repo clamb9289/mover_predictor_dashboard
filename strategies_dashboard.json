@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:40-05:00",
+ "updated": "2027-01-01T16:23-05:00",
  "today": "2027-01-01",
  "paper_trading": {
   "status": "live",
@@ -15912,9 +15912,9 @@
   "next_decision": "Formal review at 12 cohorts with 6-month marks (~Oct 2027); interim reads every 2 weeks",
   "summary": {
    "1m": {
-    "cohorts": 3,
-    "mean_vs_pool": 3.8,
-    "mean_ex_momentum": 4.74
+    "cohorts": 4,
+    "mean_vs_pool": 3.27,
+    "mean_ex_momentum": 3.79
    },
    "3m": {
     "cohorts": 0,
@@ -15929,8 +15929,33 @@
   },
   "cohorts": [
    {
-    "snapshot": "2026-12-16",
+    "snapshot": "2027-01-01",
     "entry_date": null,
+    "picks": [
+     "SN",
+     "CAKE",
+     "FIVE",
+     "VFC",
+     "TSLA",
+     "CHWY",
+     "SHAK",
+     "DRI",
+     "HOG",
+     "YUM"
+    ],
+    "n_pool": 103,
+    "momentum_overlap": [],
+    "missing_terms": 0,
+    "1m_vs_pool": null,
+    "3m_vs_pool": null,
+    "6m_vs_pool": null,
+    "1m_ex_mom": null,
+    "3m_ex_mom": null,
+    "6m_ex_mom": null
+   },
+   {
+    "snapshot": "2026-12-16",
+    "entry_date": "2026-12-17",
     "picks": [
      "CAKE",
      "FIVE",
@@ -16004,10 +16029,10 @@
      "SN"
     ],
     "missing_terms": 11,
-    "1m_vs_pool": null,
+    "1m_vs_pool": 1.69,
     "3m_vs_pool": null,
     "6m_vs_pool": null,
-    "1m_ex_mom": null,
+    "1m_ex_mom": 0.94,
     "3m_ex_mom": null,
     "6m_ex_mom": null
    },
